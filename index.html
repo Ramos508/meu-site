@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfólio - Miguel Ramos</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    header {
+      background: #1e293b;
+      padding: 30px;
+    }
+
+    section {
+      padding: 30px;
+    }
+
+    button {
+      position: absolute;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 10px;
+      background: #22c55e;
+      color: white;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    footer {
+      background: #020617;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Miguel Ramos</h1>
+  <p>Aprendendo programação 🚀</p>
+</header>
+
+<section>
+  <h2>Sobre mim</h2>
+  <p>
+    Gosto de jogar bola ⚽ e soltar pipa 🪁.<br>
+    Estou evoluindo na programação e criando meus próprios projetos.
+  </p>
+</section>
+
+<section>
+  <h2>Família</h2>
+  <p>
+    Meu pai: Alex Aparecido Lopes <br>
+    Minha mãe: Daiana Cristina Ramos <br>
+    Irmãos: Felipe Lopes e Éron Ramos <br><br>
+    Amo todos eles para sempre ❤️
+  </p>
+</section>
+
+<section>
+  <h2>🎮 Mini jogo</h2>
+  <p>Clique no botão se conseguir 😈</p>
+  <p>Pontos: <span id="pontos">0</span></p>
+</section>
+
+<button id="botao">Clica aqui</button>
+
+<footer>
+  <p>Feito por Miguel Ramos</p>
+</footer>
+
+<script>
+  let pontos = 0;
+  const botao = document.getElementById("botao");
+  const contador = document.getElementById("pontos");
+
+  botao.addEventListener("click", () => {
+    pontos++;
+    contador.innerText = pontos;
+
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 100);
+
+    botao.style.left = x + "px";
+    botao.style.top = y + "px";
+  });
+</script>
+
+</body>
+</html>
